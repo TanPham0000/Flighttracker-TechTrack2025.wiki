@@ -23,35 +23,8 @@ Onderzoeksvragen:
 - Welke luchthavens hebben de meeste vertrekkende en aankomende vluchten?
 - Zijn er verschillen tussen continenten in vluchtactiviteit?
 - Hoe snel verandert de luchtactiviteit in een bepaald gebied?
-- Welke soorten vliegtuigen komen het meeste voor
-- Welke vliegvelden land de Airbus A300-600ST Beluga het meest
-
-Stappenplan:
-1. **Oriëntatie en API-verkenning**
-   - Verdiepen in de documentatie van de AviationStack API
-   - Testen van endpoints met fetch() in JavaScript
-   - Kijken welke data beschikbaar is (bijv. locatie, altitude, snelheid, richting)
-   - Eenvoudige console output genereren met actuele vluchtdata
-
-2. **Datavisualisatie opzetten**
-   - Basiskaart maken met D3 (wereldkaart als SVG)
-   - Vliegtuig-iconen plotten op basis van latitude/longitude
-   - Animaties toevoegen voor beweging (richting, snelheid)
-
-3. **Interactie toevoegen**
-   - Hover-info over een vliegtuig (luchtvaartmaatschappij, vluchtcode, bestemming)
-   - Filters maken: bijv. filter op continent of maatschappij
-   - Live updates laten refreshen om de illusie van ‘real-time’ te versterken
-
-4. **Ontwerp en stijl**
-   - Rustig, informatief ontwerp in Svelte
-   - Gebruik van zachte kleuren en subtiele animaties
-   - Eventueel dark mode met dynamische kleur op basis van tijdstip
-
-5. **Reflectie en analyse**
-   - Kijken wat de visualisatie laat zien: drukte, trends, patronen
-   - Conclusies trekken over wereldwijde luchtbeweging
-   - Documenteren wat werkte en wat verbeterd kan worden
+- Welke soorten vliegtuigen komen het meeste voor?
+- Welke vliegvelden land de Airbus A300-600ST Beluga het meest?
 
 Extra ideeën:
 - Een "heatmap" van luchtdrukte over tijd
