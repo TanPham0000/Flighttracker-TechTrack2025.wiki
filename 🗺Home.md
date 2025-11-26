@@ -73,4 +73,6 @@ API: https://www.reddit.com/dev/api
 Een iets andere invalshoek was om te kijken naar postgedrag op Reddit.
 Bijvoorbeeld: over welke landen of onderwerpen wordt het meest gepost, of welke thema’s wereldwijd trending zijn. De Reddit API is gratis en redelijk uitgebreid, dus het zou leuk zijn om te combineren met sentimentanalyse of geografische data.
 
-
+## Uiteindelijke keuze
+Aviation Stack:https://aviationstack.com/
+de API heeft veel voordelen waaronder het gratis gebruik en kwaliteit van de data die je terug krijgt met goeie documentatie is het erg makkelijk te volgen. Enige grote limitatie is dat je maar 100 calls kan maken in een maand, dat is afschuwlijk weinig en daardoor moet ik mijn plan een stukje aanpassen.
