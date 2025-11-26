@@ -1,0 +1,33 @@
+# Techtrack
+
+# ✈️ Vliegtuigen
+
+## 💡 Project Samenvatting
+
+Dit is een interactieve webapplicatie ontwikkeld voor de minor Information Design. Het doel is om **real-time vluchtdata** te visualiseren met behulp van de AviationStack API. [cite_start]ik focus op het inzichtelijk maken van wereldwijde luchtbewegingen, drukke luchtcorridors, en de 'ademhaling van de wereld' via vliegtuigen[cite: 1, 3, 5, 16].
+
+[cite_start]Gebruikte technologieën zijn **Svelte** voor de structuur en **D3.js** voor de dynamische datavisualisatie[cite: 4, 15].
+
+---
+
+## 🗺 Navigatie & Volledige Documentatie
+| Document | Focus | Status |
+| :--- | :--- | :--- |
+| **[01_Inleiding.md](docs/01_Inleiding.md)** | Doel, tools en projectbeschrijving | **Definitief** |
+| **[02_Onderzoek.md](docs/02_Onderzoek.md)** | De centrale onderzoeksvragen en bevindingen | To Do |
+| **[03_API_en_Data.md](docs/03_API_en_Data.md)** | API-verkenning en datastructuur | To Do |
+| **[04_Visualisatie.md](docs/04_Visualisatie.md)** | Keuzes voor D3.js en interactie | To Do |
+| **[05_Ontwikkeling.md](docs/05_Stappenplan.md)** | Voortgangsstatus van de ontwikkeling | To Do |
+| **[06_Reflectie.md](docs/06_Reflectie.md)** | Conclusies en leermomenten | To Do |
+
+**Voortgang Tracking:**
+Bekijk de **[GitHub Projects Tab](https://github.com/TanPham0000/FlightTracker)** voor de actuele planning, taken en status.
+https://www.library.fridoverweij.com/docs/d3tutorial/maps_interaction.html 
+
+
+Inspiratie en oplossing voor D3 globe functie https://github.com/ben-tiki/d3-globe 
+https://svelte.dev/playground/33d086ab38fb42c48c39bd5f191fb890?version=3.46.6
+
+Inspiratie voor project MUST SEE: https://objectiveunclear.com/airloom.html
+
+
