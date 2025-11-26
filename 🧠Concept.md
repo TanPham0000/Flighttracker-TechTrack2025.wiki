@@ -13,37 +13,6 @@ Tools:
 - AviationStack API (real-time flight data)
 - potentieel nog een weather API voor extra data
 
-Scaffold Svelte:
-MY-APP/
-├── .svelte-kit/
-│   └── generated/
-│       ├── ambient.d.ts
-│       └── non-ambient.d.ts
-├── node_modules/
-├── src/
-│   ├── components/
-│   │   ├── Header.svelte
-│   │   └── Lineplot.svelte
-│   ├── lib/
-│   │   ├── assets/
-│   │   │   └── favicon.svg
-│   │   └── index.js
-│   ├── routes/
-│   │   ├── +layout.svelte
-│   │   ├── +page.svelte
-│   │   └── app.html
-│   └── app.html (appears twice?)
-├── static/
-│   └── robots.txt
-├── .gitignore
-├── .npmrc
-├── package-lock.json
-├── package.json
-├── README.md
-├── svelte.config.js
-├── tsconfig.json
-└── vite.config.js
-
 Doel:
 Een dynamische webapplicatie die visueel laat zien hoe de lucht zich constant vult en leegloopt — een soort ‘ademhaling van de wereld’ via vliegtuigen. Daarnaast wil ik onderzoeken wat we kunnen leren van deze data: waar zijn de drukste luchtcorridors, welke luchthavens zijn het actiefst, en hoe ziet dat eruit in real time?
 
