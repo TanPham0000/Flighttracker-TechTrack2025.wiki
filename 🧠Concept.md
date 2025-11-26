@@ -32,10 +32,10 @@ Extra ideeën:
 - Vergelijking tussen continenten (Europa vs. Azië)
 - Animatie van “één dag in de lucht”
 
-Samenvatting:
-Dit project combineert design, data en technologie op een visuele manier. Met D3 en Svelte wil ik data tot leven brengen — niet in cijfers, maar in beweging. Vliegtuigen vormen hier een symbool voor 
 
 <img width="818" height="614" alt="Screenshot 2025-11-14 150238" src="https://github.com/user-attachments/assets/1acee836-ef24-405b-b834-c7f5c4ebb43d" />
-onze verbonden wereld.
 Zo wil ik mijn data verzamelen en structuren
+<img width="1920" height="1080" alt="Slide 16_9 - 2" src="https://github.com/user-attachments/assets/c5ecf861-229e-4b1e-8a76-ecb6b9719a4a" />
+<img width="1920" height="1080" alt="2" src="https://github.com/user-attachments/assets/85b123ce-39a4-4b1c-8b23-be108256cdb5" />
+<img width="1920" height="1080" alt="Slide 16_9 - 1" src="https://github.com/user-attachments/assets/c47dc226-f838-41b8-8b71-b739fc38902e" />
 
