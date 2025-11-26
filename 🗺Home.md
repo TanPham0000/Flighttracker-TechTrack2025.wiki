@@ -39,8 +39,8 @@ De focus ligt op het visualiseren van real-time vluchtdata om patronen, drukke c
 * [cite_start]Welke soorten vliegtuigen komen het meeste voor? [cite: 11]
 
 
-## # # 02 Onderzoek
-### ## # API zoektocht
+## 02 Onderzoek
+### API zoektocht
 Eerste gedachtes en bekeken API's
 Noorderlicht:
 API: https://openweathermap.org/api 
