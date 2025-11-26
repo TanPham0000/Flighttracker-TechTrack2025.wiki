@@ -4,9 +4,9 @@
 
 ## 💡 Project Samenvatting
 
-Dit is een interactieve webapplicatie ontwikkeld voor de minor Information Design. Het doel is om **real-time vluchtdata** te visualiseren met behulp van de AviationStack API. [cite_start]ik focus op het inzichtelijk maken van wereldwijde luchtbewegingen, drukke luchtcorridors, en de 'ademhaling van de wereld' via vliegtuigen[cite: 1, 3, 5, 16].
+Dit is een interactieve webapplicatie ontwikkeld voor de minor Information Design. Het doel is om **real-time vluchtdata** te visualiseren met behulp van de AviationStack API.ik focus op het inzichtelijk maken van wereldwijde luchtbewegingen, drukke luchtcorridors via vliegtuigen.
 
-[cite_start]Gebruikte technologieën zijn **Svelte** voor de structuur en **D3.js** voor de dynamische datavisualisatie[cite: 4, 15].
+Gebruikte technologieën zijn **Svelte** voor de structuur en **D3.js** voor de dynamische datavisualisatie.
 
 ---
 
@@ -23,20 +23,20 @@ De focus ligt op het visualiseren van real-time vluchtdata om patronen, drukke c
 
 | Component | Tool / API | Doel |
 | :--- | :--- | :--- |
-| **Framework** | Svelte | [cite_start]Voor een component-based en lichtgewicht structuur [cite: 4] |
-| **Datavisualisatie** | D3.js | [cite_start]Voor het maken van kaarten, vluchtroutes, en animaties [cite: 4, 15] |
-| **Real-time Data** | AviationStack API | Airlabs API | [cite_start]Levert actuele vluchtinformatie (locatie, snelheid, etc.) [cite: 2, 4, 57] |
-| **Styling & Structuur** | HTML, CSS, JavaScript | [cite_start]Basisbouwstenen van de webapp [cite: 4] |
+| **Framework** | Svelte |Voor een component-based en lichtgewicht structuur |
+| **Datavisualisatie** | D3.js | Voor het maken van kaarten, vluchtroutes, en animaties |
+| **Real-time Data** | AviationStack API | Airlabs API | Levert actuele vluchtinfo matie (locatie, snelheid, etc.) |
+| **Styling & Structuur** | HTML, CSS, JavaScript | Basisbouwstenen van de webapp|
 
 ## 🔍 Onderzoeksvragen (Leidend voor de Data-Analyse)
 
-[cite_start]De visualisatie zal antwoord moeten geven op de volgende vragen[cite: 7, 8, 9, 10, 11]:
+De visualisatie zal antwoord moeten geven op de volgende vragen:
 
-* [cite_start]Welke regio’s hebben op een bepaald moment de meeste vluchten in de lucht? [cite: 7]
-* [cite_start]Zijn er patronen te herkennen in drukte per tijdstip of dag? [cite: 8]
-* [cite_start]Welke luchthavens hebben de meeste vertrekkende en aankomende vluchten? [cite: 9]
-* [cite_start]Hoe snel verandert de luchtactiviteit in een bepaald gebied (real-time)? [cite: 10]
-* [cite_start]Welke soorten vliegtuigen komen het meeste voor? [cite: 11]
+* Welke regio’s hebben op een bepaald moment de meeste vluchten in de lucht? 
+* Zijn er patronen te herkennen in drukte per tijdstip of dag? 
+* Welke luchthavens hebben de meeste vertrekkende en aankomende vluchten? 
+* Hoe snel verandert de luchtactiviteit in een bepaald gebied (real-time)?
+* Welke soorten vliegtuigen komen het meeste voor? 
 
 
 ## 02 Onderzoek
