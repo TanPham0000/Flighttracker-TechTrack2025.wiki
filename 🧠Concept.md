@@ -33,4 +33,9 @@ Extra ideeën:
 - Animatie van “één dag in de lucht”
 
 Samenvatting:
-Dit project combineert design, data en technologie op een visuele manier. Met D3 en Svelte wil ik data tot leven brengen — niet in cijfers, maar in beweging. Vliegtuigen vormen hier een symbool voor onze verbonden wereld.
+Dit project combineert design, data en technologie op een visuele manier. Met D3 en Svelte wil ik data tot leven brengen — niet in cijfers, maar in beweging. Vliegtuigen vormen hier een symbool voor 
+
+<img width="818" height="614" alt="Screenshot 2025-11-14 150238" src="https://github.com/user-attachments/assets/1acee836-ef24-405b-b834-c7f5c4ebb43d" />
+onze verbonden wereld.
+Zo wil ik mijn data verzamelen en structuren
+
