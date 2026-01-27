@@ -14,3 +14,5 @@ Begonnen met Aviationstack. Die was goed, met data van hoge kwaliteit, alleen ha
 Ik heb ook een poging gewaagd met https://airplanes.live/api-guide/. . Deze API werkte een beetje vreemd en ik snap nog steeds niet helemaal wat er precies wordt teruggestuurd. Ik had deze gevonden via https://objectiveunclear.com/airloom.html..
 
 Uiteindelijk ben ik gaan zoeken naar een API zonder limiet en kwam ik uit bij https://api.adsb.lol/docs. . Deze kon ik gebruiken, met een fijn JSON‑bestand dat duidelijk te lezen is.
+
+<img width="1454" height="894" alt="{FC6A6551-063A-47DB-8B71-75446B1CE947}" src="https://github.com/user-attachments/assets/46eb330e-71ec-4582-b685-b8933c972ff9" />
