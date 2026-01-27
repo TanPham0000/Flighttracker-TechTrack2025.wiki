@@ -3,7 +3,7 @@
 
 ## 💡 Project Samenvatting
 
-Dit is een interactieve webapplicatie ontwikkeld voor de minor Information Design. Het doel is om **real-time vluchtdata** te visualiseren met behulp van de AviationStack API.ik focus op het inzichtelijk maken van wereldwijde luchtbewegingen, drukke luchtcorridors via vliegtuigen.
+Dit is een interactieve webapplicatie ontwikkeld voor de minor Information Design. Het doel is om **real-time vluchtdata** te visualiseren met behulp van een openbare API. ik focus op het inzichtelijk maken van wereldwijde luchtbewegingen, drukke luchtcorridors via vliegtuigen.
 
 Gebruikte technologieën zijn **Svelte** voor de structuur en **D3.js** voor de dynamische datavisualisatie.
 
