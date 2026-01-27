@@ -9,10 +9,6 @@ Gebruikte technologieën zijn **Svelte** voor de structuur en **D3.js** voor de 
 
 ---
 
-**Voortgang Tracking:**
-Bekijk de **[GitHub Projects Tab](https://github.com/TanPham0000/FlightTracker)** voor de actuele planning, taken en status.
-# 01 Inleiding: Project Vliegtuigen
-
 ## 🎯 Doelstelling
 
 Het hoofddoel is het ontwikkelen van een **dynamische webapplicatie** die visueel laat zien hoe de lucht zich constant vult en leegloopt
